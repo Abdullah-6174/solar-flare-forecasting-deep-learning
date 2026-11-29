@@ -1,0 +1,16 @@
+device: cuda
+train 10,854 (flaring 2436) | val 2,782 (flaring 533) | test 382 (flaring 35)
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+Horizon 24h  (n=17 flaring test sequences):
+  mean attention-on-PIL fraction : 0.220
+  mean chance baseline (PIL area) : 0.059
+  lift over chance               : +0.161
+
+Horizon 48h  (n=26 flaring test sequences):
+  mean attention-on-PIL fraction : 0.026
+  mean chance baseline (PIL area) : 0.057
+  lift over chance               : -0.031
+
+saved proximity data and 12 example overlays per horizon to /workspace/training_bundle/processed/gradcam

@@ -1,0 +1,5 @@
+device: cuda
+train 10,854 (flaring 2436) | val 2,782 (flaring 533) | test 382 (flaring 35)
+24h: 2782 validation sequences, mean calibrated prob 0.103, base rate 0.146
+48h: 2782 validation sequences, mean calibrated prob 0.167, base rate 0.188
+saved validation predictions to checkpoints/val_results_final.npz

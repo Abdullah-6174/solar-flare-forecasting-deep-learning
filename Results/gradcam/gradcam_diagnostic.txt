@@ -1,0 +1,20 @@
+device: cuda
+train 10,854 (flaring 2436) | val 2,782 (flaring 533) | test 382 (flaring 35)
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+CYCLE 24 VAL (clean) | 24h  (n=60):
+  attention-on-PIL 0.134 | chance 0.025 | lift +0.108
+  mean blank-pixel fraction of frames: 0.89
+
+CYCLE 24 VAL (clean) | 48h  (n=60):
+  attention-on-PIL 0.005 | chance 0.028 | lift -0.023
+  mean blank-pixel fraction of frames: 0.88
+
+CYCLE 23 TEST (sparse) | 24h  (n=17):
+  attention-on-PIL 0.220 | chance 0.059 | lift +0.161
+  mean blank-pixel fraction of frames: 0.50
+
+CYCLE 23 TEST (sparse) | 48h  (n=26):
+  attention-on-PIL 0.026 | chance 0.057 | lift -0.031
+  mean blank-pixel fraction of frames: 0.58
