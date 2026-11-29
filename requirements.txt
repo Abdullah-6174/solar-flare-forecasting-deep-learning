@@ -1,0 +1,31 @@
+# ============================================================================
+# requirements.txt
+# Deep Learning-Based 24 to 48 Hour Forecasting of Solar Flares
+# Using Spatiotemporal Solar Magnetogram Data
+#
+# Version-pinned to the environment that produced the reported results.
+# torch is pinned to the version used on the RunPod training pod (CUDA 12.8);
+# the remaining versions are from the local environment used for data
+# acquisition and figure generation, which matched the pod closely.
+#
+# Two pipelines use different subsets of these libraries:
+#   - Data acquisition pipeline: drms, sunpy[net], tqdm, h5py, requests,
+#     plus numpy, pandas, pillow, astropy, scipy.
+#   - Training and evaluation pipeline: torch, numpy, pandas, pillow,
+#     astropy, scipy, scikit-learn, matplotlib.
+# Installing everything below satisfies both.
+# ============================================================================
+
+torch==2.8.0
+numpy==2.2.3
+pandas==2.2.3
+pillow==11.1.0
+astropy==8.0.1
+scipy==1.15.2
+scikit-learn==1.6.1
+matplotlib==3.10.1
+drms==0.9.1
+sunpy[net]==8.0.0
+tqdm==4.67.1
+h5py==3.16.0
+requests==2.34.2
