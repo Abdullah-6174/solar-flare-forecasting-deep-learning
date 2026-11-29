@@ -1,0 +1,23 @@
+device: cuda
+train 10,854 (flaring 2436) | val 2,782 (flaring 533) | test 382 (flaring 35)
+/usr/local/lib/python3.12/dist-packages/torch/optim/lbfgs.py:457: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  loss = float(closure())
+
+================ TEST RESULTS (Cycle 23, unseen) ================
+
+Horizon 24h  (operating threshold 0.66 selected on validation):
+  TSS  0.246   95% CI [0.119, 0.349]
+  HSS  0.047
+  BSS  -8.069
+  ECE  0.694
+  (validation TSS at this threshold: 0.643)
+
+Horizon 48h  (operating threshold 0.59 selected on validation):
+  TSS  0.078   95% CI [-0.018, 0.152]
+  HSS  0.016
+  BSS  -5.740
+  ECE  0.672
+  (validation TSS at this threshold: 0.653)
+
+saved test predictions to checkpoints/test_results.npz
